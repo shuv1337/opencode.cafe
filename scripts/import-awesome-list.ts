@@ -6,15 +6,10 @@
  *   --repo <owner/repo>
  *   --ref <git ref>
  *   --output <path>
- *   --convex (output Convex import-ready documents)
- *   --status <approved|pending|rejected>
  *
  * Environment:
  *   AWESOME_OPENCODE_REPO
  *   AWESOME_OPENCODE_REF
- *   AWESOME_IMPORT_AUTHOR_ID
- *   AWESOME_IMPORT_AUTHOR_NAME
- *   AWESOME_IMPORT_AUTHOR_EMAIL
  *   GITHUB_TOKEN
  */
 
@@ -73,17 +68,6 @@ interface ImportableExtension {
   homepageUrl?: string;
   tags: string[];
   installation: string;
-}
-
-interface ConvexExtensionDocument extends ImportableExtension {
-  author: {
-    userId: string;
-    name: string;
-    email: string;
-  };
-  status: "approved" | "pending" | "rejected";
-  createdAt: number;
-  updatedAt: number;
 }
 
 interface GitTreeItem {
@@ -314,43 +298,12 @@ function toImportable(entry: ParsedEntry): ImportableExtension | null {
   };
 }
 
-function buildConvexDocument(
-  extension: ImportableExtension,
-  status: ConvexExtensionDocument["status"],
-  uniqueSuffix: number,
-): ConvexExtensionDocument {
-  const timestamp = Date.now();
-  const authorId = process.env.AWESOME_IMPORT_AUTHOR_ID ?? "awesome-opencode";
-  const authorName = process.env.AWESOME_IMPORT_AUTHOR_NAME ?? "awesome-opencode";
-  const authorEmail = process.env.AWESOME_IMPORT_AUTHOR_EMAIL ?? "imports@opencode.cafe";
-
-  return {
-    ...extension,
-    author: {
-      userId: authorId,
-      name: authorName,
-      email: authorEmail,
-    },
-    status,
-    createdAt: timestamp + uniqueSuffix,
-    updatedAt: timestamp + uniqueSuffix,
-  };
-}
-
 async function main() {
   const args = process.argv.slice(2);
   const outputFlagIndex = args.findIndex((arg) => arg === "--output");
   const outputPath = outputFlagIndex !== -1 && args[outputFlagIndex + 1]
     ? args[outputFlagIndex + 1]
     : "./scripts/awesome-opencode-parsed.json";
-  const isConvexOutput = args.includes("--convex");
-  const statusFlagIndex = args.findIndex((arg) => arg === "--status");
-  const statusValue = statusFlagIndex !== -1 && args[statusFlagIndex + 1]
-    ? args[statusFlagIndex + 1]
-    : "approved";
-  const status = statusValue === "pending" || statusValue === "rejected"
-    ? statusValue
-    : "approved";
 
   try {
     const repo = resolveAwesomeRepo(args);
@@ -372,14 +325,10 @@ async function main() {
       .map((entry) => toImportable(entry))
       .filter((entry): entry is ImportableExtension => Boolean(entry));
 
-    const output = isConvexOutput
-      ? importable.map((extension, index) => buildConvexDocument(extension, status, index + 1))
-      : importable;
-
     console.log(`Parsed ${entries.length} YAML entries`);
     console.log(`Prepared ${importable.length} importable extensions`);
 
-    await fs.writeFile(outputPath, JSON.stringify(output, null, 2));
+    await fs.writeFile(outputPath, JSON.stringify(importable, null, 2));
     console.log(`Saved import data to ${outputPath}`);
   } catch (error) {
     console.error("Error:", error);
