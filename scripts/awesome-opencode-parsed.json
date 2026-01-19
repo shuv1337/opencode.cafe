@@ -1,330 +1,879 @@
 [
   {
-    "name": "Opencode-Google-AI-Search-Plugin",
-    "url": "https://github.com/IgorWarzocha/Opencode-Google-AI-Search-Plugin",
-    "description": "An opencode plugin that exposes a native tool for querying Google AI Mode (SGE).",
-    "category": "plugins",
-    "repoOwner": "IgorWarzocha",
-    "repoName": "Opencode-Google-AI-Search-Plugin"
+    "productId": "agentic",
+    "type": "plugin",
+    "displayName": "Agentic",
+    "description": "Modular AI agents",
+    "repoUrl": "https://github.com/Cluster444/agentic",
+    "tags": [
+      "agent"
+    ],
+    "installation": "## Overview\n\nModular AI agents and commands for structured software development with opencode."
   },
   {
-    "name": "Opencode-Context-Analysis-Plugin",
-    "url": "https://github.com/IgorWarzocha/Opencode-Context-Analysis-Plugin",
-    "description": "An opencode plugin that provides detailed token usage analysis for your AI sessions.",
-    "category": "plugins",
-    "repoOwner": "IgorWarzocha",
-    "repoName": "Opencode-Context-Analysis-Plugin"
+    "productId": "awesome-claude-code-subagents",
+    "type": "plugin",
+    "displayName": "Claude Subagents",
+    "description": "Claude Code subagents",
+    "repoUrl": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+    "tags": [
+      "agent"
+    ],
+    "installation": "## Overview\n\nComprehensive reference repository for production-ready Claude Code subagents."
   },
   {
-    "name": "opencode-ignore",
-    "url": "https://github.com/lgladysz/opencode-ignore",
-    "description": "Plugin to ignore directory / file based on pattern.",
-    "category": "plugins",
-    "repoOwner": "lgladysz",
-    "repoName": "opencode-ignore"
+    "productId": "opencode-agents",
+    "type": "plugin",
+    "displayName": "Opencode Agents",
+    "description": "Enhanced workflows",
+    "repoUrl": "https://github.com/darrenhinde/opencode-agents",
+    "tags": [
+      "agent"
+    ],
+    "installation": "## Overview\n\nA set of opencode configurations, prompts, agents, and plugins for enhanced development workflows."
   },
   {
-    "name": "opencode-warcraft-notifications",
-    "url": "https://github.com/pantheon-org/opencode-warcraft-notifications",
-    "description": "Notification plugin with Warcraft sounds for opencode completion alerts.",
-    "category": "plugins",
-    "repoOwner": "pantheon-org",
-    "repoName": "opencode-warcraft-notifications"
+    "productId": "redstone",
+    "type": "plugin",
+    "displayName": "Redstone",
+    "description": "AI-built Minecraft plugins",
+    "repoUrl": "https://github.com/BackGwa/Redstone",
+    "tags": [
+      "agent"
+    ],
+    "installation": "## Overview\n\nan Opencode agent that simplifies Minecraft plugin development and deployment."
   },
   {
-    "name": "with-context-mcp",
-    "url": "https://github.com/boxpositron/with-context-mcp",
-    "description": "MCP server for managing project-specific markdown notes with templates, batch edits, and ignore patterns.",
-    "category": "plugins",
-    "repoOwner": "boxpositron",
-    "repoName": "with-context-mcp"
+    "productId": "opencode-agent-memory",
+    "type": "plugin",
+    "displayName": "Agent Memory",
+    "description": "Letta-inspired memory",
+    "repoUrl": "https://github.com/joshuadavidthomas/opencode-agent-memory",
+    "tags": [],
+    "installation": "## Overview\n\nGives the agent persistent, self-editable memory blocks inspired by Letta agents."
   },
   {
-    "name": "opencode-skills",
-    "url": "https://github.com/malhashemi/opencode-skills",
-    "description": "Plugin for managing and organizing opencode skills and capabilities.",
-    "category": "plugins",
-    "repoOwner": "malhashemi",
-    "repoName": "opencode-skills"
+    "productId": "opencode-agent-skills",
+    "type": "plugin",
+    "displayName": "Agent Skills (JDT)",
+    "description": "Dynamic skills loader",
+    "repoUrl": "https://github.com/joshuadavidthomas/opencode-agent-skills",
+    "tags": [],
+    "installation": "## Overview\n\nDynamic skills loader that discovers skills from project, user, and plugin directories."
   },
   {
-    "name": "openskills",
-    "url": "https://github.com/numman-ali/openskills",
-    "description": "Alternative skills management plugin for opencode with enhanced features.",
-    "category": "plugins",
-    "repoOwner": "numman-ali",
-    "repoName": "openskills"
+    "productId": "opencode-antigravity-auth",
+    "type": "plugin",
+    "displayName": "Antigravity Auth",
+    "description": "Google Antigravity models",
+    "repoUrl": "https://github.com/NoeFabris/opencode-antigravity-auth",
+    "tags": [],
+    "installation": "## Overview\n\nUse Gemini and Anthropic models for free via Google Antigravity IDE authentication."
   },
   {
-    "name": "opencode-smart-title",
-    "url": "https://github.com/Tarquinen/opencode-smart-title",
-    "description": "Auto-generates meaningful session titles using AI.",
-    "category": "plugins",
-    "repoOwner": "Tarquinen",
-    "repoName": "opencode-smart-title"
+    "productId": "opencode-antigravity-multi-auth",
+    "type": "plugin",
+    "displayName": "Antigravity Multi-Auth",
+    "description": "Multiple Google accounts",
+    "repoUrl": "https://github.com/theblazehen/opencode-antigravity-multi-auth",
+    "tags": [],
+    "installation": "## Overview\n\nFork of opencode-antigravity-auth that allows using multiple Google accounts with automatic rotation when rate limited."
   },
   {
-    "name": "opencode-background",
-    "url": "https://github.com/zenobi-us/opencode-background",
-    "description": "Background process management plugin for opencode.",
-    "category": "plugins",
-    "repoOwner": "zenobi-us",
-    "repoName": "opencode-background"
+    "productId": "opencode-background-agents",
+    "type": "plugin",
+    "displayName": "Background Agents",
+    "description": "Async agent delegation",
+    "repoUrl": "https://github.com/kdcokenny/opencode-background-agents",
+    "tags": [],
+    "installation": "## Overview\n\nClaude Code-style background agents with async delegation and context persistence."
   },
   {
-    "name": "opencode-dynamic-context-pruning",
-    "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
-    "description": "Plugin that optimizes token usage by pruning obsolete tool outputs from conversation context.",
-    "category": "plugins",
-    "repoOwner": "Tarquinen",
-    "repoName": "opencode-dynamic-context-pruning"
+    "productId": "opencode-background",
+    "type": "plugin",
+    "displayName": "Background",
+    "description": "Background process management",
+    "repoUrl": "https://github.com/zenobi-us/opencode-background",
+    "tags": [],
+    "installation": "## Overview\n\nBackground process management plugin for opencode."
   },
   {
-    "name": "opencode-tokenscope",
-    "url": "https://github.com/ramtinJ95/opencode-tokenscope",
-    "description": "Tokenscope, Comprehensive token usage analysis and cost tracking for opencode sessions.",
-    "category": "plugins",
-    "repoOwner": "ramtinJ95",
-    "repoName": "opencode-tokenscope"
+    "productId": "opencode-beads",
+    "type": "plugin",
+    "displayName": "Beads Plugin",
+    "description": "Beads issue tracker integration",
+    "repoUrl": "https://github.com/joshuadavidthomas/opencode-beads",
+    "tags": [],
+    "installation": "## Overview\n\nIntegration for Steve Yegge's beads issue tracker with /bd-* commands."
   },
   {
-    "name": "opencode-openai-codex-auth",
-    "url": "https://github.com/numman-ali/opencode-openai-codex-auth",
-    "description": "This plugin enables opencode to use OpenAI's Codex backend via ChatGPT Plus/Pro OAuth authentication, allowing you to use your ChatGPT subscription instead of OpenAI Platform API credits.",
-    "category": "plugins",
-    "repoOwner": "numman-ali",
-    "repoName": "opencode-openai-codex-auth"
+    "productId": "claude-code-safety-net",
+    "type": "plugin",
+    "displayName": "CC Safety Net",
+    "description": "Safety net catching destructive commands",
+    "repoUrl": "https://github.com/kenryu42/claude-code-safety-net",
+    "tags": [],
+    "installation": "## Overview\n\nA Claude Code plugin that acts as a safety net, catching destructive git and filesystem commands before they execute."
   },
   {
-    "name": "OpenHax codex",
-    "url": "https://github.com/open-hax/codex",
-    "description": "OAuth authentication plugin for personal coding assistance with ChatGPT Plus/Pro subscriptions - uses OpenAI's official authentication method",
-    "category": "plugins",
-    "repoOwner": "open-hax",
-    "repoName": "codex"
+    "productId": "opencode-context-analysis-plugin",
+    "type": "plugin",
+    "displayName": "Context Analysis",
+    "description": "Token usage analysis",
+    "repoUrl": "https://github.com/IgorWarzocha/Opencode-Context-Analysis-Plugin",
+    "tags": [],
+    "installation": "## Overview\n\nAn opencode plugin that provides detailed token usage analysis for your AI sessions."
   },
   {
-    "name": "opencode-sessions",
-    "url": "https://github.com/malhashemi/opencode-sessions",
-    "description": "Session management plugin for OpenCode with multi-agent collaboration support",
-    "category": "plugins",
-    "repoOwner": "malhashemi",
-    "repoName": "opencode-sessions"
+    "productId": "opencode-devcontainers",
+    "type": "plugin",
+    "displayName": "Devcontainers",
+    "description": "Multi-branch devcontainers",
+    "repoUrl": "https://github.com/athal7/opencode-devcontainers",
+    "tags": [],
+    "installation": "## Overview\n\nPlugin for running multiple devcontainer instances with auto-assigned ports and branch-based isolation."
   },
   {
-    "name": "Opencode-Roadmap",
-    "url": "https://github.com/IgorWarzocha/Opencode-Roadmap",
-    "description": "Strategic roadmap planning and multi-agent coordination plugin. Provides project-wide planning capabilities with immutable history and auto-archiving.",
-    "category": "plugins",
-    "repoOwner": "IgorWarzocha",
-    "repoName": "Opencode-Roadmap"
+    "productId": "opencode-direnv",
+    "type": "plugin",
+    "displayName": "Direnv",
+    "description": "Load direnv variables",
+    "repoUrl": "https://github.com/simonwjackson/opencode-direnv",
+    "tags": [],
+    "installation": "## Overview\n\nAutomatically loads direnv environment variables at session start. Perfect for Nix flakes."
   },
   {
-    "name": "opencode-gemini-auth",
-    "url": "https://github.com/jenslys/opencode-gemini-auth",
-    "description": "Authenticate the Opencode CLI with your Google account so you can use your existing Gemini plan and its included quota instead of API billing",
-    "category": "plugins",
-    "repoOwner": "jenslys",
-    "repoName": "opencode-gemini-auth"
+    "productId": "opencode-dynamic-context-pruning",
+    "type": "plugin",
+    "displayName": "Dynamic Context Pruning",
+    "description": "Optimize token usage",
+    "repoUrl": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+    "tags": [],
+    "installation": "## Overview\n\nPlugin that optimises token usage by pruning obsolete tool outputs from conversation context."
   },
   {
-    "name": "opencode-direnv",
-    "url": "https://github.com/simonwjackson/opencode-direnv",
-    "description": "Automatically loads direnv environment variables at session start. Perfect for Nix flakes and project-specific environments.",
-    "category": "plugins",
-    "repoOwner": "simonwjackson",
-    "repoName": "opencode-direnv"
+    "productId": "envsitter-guard",
+    "type": "plugin",
+    "displayName": "Envsitter Guard",
+    "description": "Prevent .env leaks",
+    "repoUrl": "https://github.com/boxpositron/envsitter-guard",
+    "tags": [],
+    "installation": "## Overview\n\nOpenCode plugin that prevents agents/tools from reading or editing sensitive .env* files, while still allowing safe inspection via EnvSitter (keys + deterministic fingerprints; never values)."
   },
   {
-    "name": "oh-my-opencode",
-    "url": "https://github.com/code-yeongyu/oh-my-opencode",
-    "description": "Background agents, pre-built tools (LSP/AST/MCP), curated agents, and Claude Code compatible layer.",
-    "category": "plugins",
-    "repoOwner": "code-yeongyu",
-    "repoName": "oh-my-opencode"
+    "productId": "opencode-froggy",
+    "type": "plugin",
+    "displayName": "Froggy",
+    "description": "Hooks and specialized agents",
+    "repoUrl": "https://github.com/smartfrog/opencode-froggy",
+    "tags": [],
+    "installation": "## Overview\n\nPlugin providing Claude Code-style hooks, specialized agents, and tools like gitingest."
   },
   {
-    "name": "opencode-ai-poimandres-theme",
-    "url": "https://github.com/ajaxdude/opencode-ai-poimandres-theme",
-    "description": "Poimandres theme for opencode.",
-    "category": "themes",
-    "repoOwner": "ajaxdude",
-    "repoName": "opencode-ai-poimandres-theme"
+    "productId": "opencode-gemini-auth",
+    "type": "plugin",
+    "displayName": "Gemini Auth",
+    "description": "Google account auth",
+    "repoUrl": "https://github.com/jenslys/opencode-gemini-auth",
+    "tags": [],
+    "installation": "## Overview\n\nAuthenticate the Opencode CLI with your Google account so you can use your existing Gemini plan."
   },
   {
-    "name": "Agentic",
-    "url": "https://github.com/Cluster444/agentic",
-    "description": "Modular AI agents and commands for structured software development with opencode.",
-    "category": "agents",
-    "repoOwner": "Cluster444",
-    "repoName": "agentic"
+    "productId": "opencode-google-ai-search-plugin",
+    "type": "plugin",
+    "displayName": "Google AI Search",
+    "description": "Query Google AI Mode (SGE)",
+    "repoUrl": "https://github.com/IgorWarzocha/Opencode-Google-AI-Search-Plugin",
+    "tags": [],
+    "installation": "## Overview\n\nAn opencode plugin that exposes a native tool for querying Google AI Mode (SGE)."
   },
   {
-    "name": "awesome-claude-code-subagents",
-    "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
-    "description": "Comprehensive reference repository for production-ready Claude Code subagents.",
-    "category": "agents",
-    "repoOwner": "VoltAgent",
-    "repoName": "awesome-claude-code-subagents"
+    "productId": "opencode-handoff",
+    "type": "plugin",
+    "displayName": "Handoff",
+    "description": "Session handoff prompts",
+    "repoUrl": "https://github.com/joshuadavidthomas/opencode-handoff",
+    "tags": [],
+    "installation": "## Overview\n\nCreates focused handoff prompts for continuing work in a new session."
   },
   {
-    "name": "opencode-agents",
-    "url": "https://github.com/darrenhinde/opencode-agents",
-    "description": "A set of opencode configurations, prompts, agents, and plugins for enhanced development workflows.",
-    "category": "agents",
-    "repoOwner": "darrenhinde",
-    "repoName": "opencode-agents"
+    "productId": "micode",
+    "type": "plugin",
+    "displayName": "Micode",
+    "description": "Brainstorm-Plan-Implement workflow",
+    "repoUrl": "https://github.com/vtemian/micode",
+    "tags": [],
+    "installation": "## Overview\n\nStructured workflow with session continuity, subagent orchestration, git worktree isolation, and AST-aware tools."
   },
   {
-    "name": "ocmonitor-share",
-    "url": "https://github.com/Shlomob/ocmonitor-share",
-    "description": "A CLI tool for monitoring and analysing opencode AI coding usage.",
-    "category": "projects",
-    "repoOwner": "Shlomob",
-    "repoName": "ocmonitor-share"
+    "productId": "opencode-model-announcer",
+    "type": "plugin",
+    "displayName": "Model Announcer",
+    "description": "Model self-awareness",
+    "repoUrl": "https://github.com/ramarivera/opencode-model-announcer",
+    "tags": [],
+    "installation": "## Overview\n\nAutomatically injects the current model name into the chat context so the LLM is self-aware."
   },
   {
-    "name": "occtx",
-    "url": "https://github.com/hungthai1401/occtx",
-    "description": "A command-line tool for switching between different opencode contexts quickly.",
-    "category": "projects",
-    "repoOwner": "hungthai1401",
-    "repoName": "occtx"
+    "productId": "opencode-morph-fast-apply",
+    "type": "plugin",
+    "displayName": "Morph Fast Apply",
+    "description": "10,500+ tokens/sec code editing",
+    "repoUrl": "https://github.com/JRedeker/opencode-morph-fast-apply",
+    "tags": [],
+    "installation": "## Overview\n\nIntegrates Morph's Fast Apply API for faster code editing with lazy edit markers and unified diff output."
   },
   {
-    "name": "mcp-voice-interface",
-    "url": "https://github.com/shantur/mcp-voice-interface",
-    "description": "Talk to AI assistants using your voice through a web browser. Compatible with Claude Desktop, opencode, and other MCP-enabled AI tools.",
-    "category": "projects",
-    "repoOwner": "shantur",
-    "repoName": "mcp-voice-interface"
+    "productId": "oh-my-opencode-slim",
+    "type": "plugin",
+    "displayName": "Oh My Opencode Slim",
+    "description": "Lightweight agent orchestration with reduced token usage",
+    "repoUrl": "https://github.com/alvinunreal/oh-my-opencode-slim",
+    "homepageUrl": "https://ohmyopencodeslim.com",
+    "tags": [
+      "agents",
+      "orchestration",
+      "background-tasks",
+      "lsp",
+      "mcp"
+    ],
+    "installation": "## Overview\n\nSlimmed-down fork of oh-my-opencode focused on core agent orchestration. Features specialized sub-agents (Explorer, Oracle, Librarian, Designer, etc.), background task management, LSP/AST tools, tmux integration for live agent visibility, and MCP servers. Optimized to consume significantly fewer tokens."
   },
   {
-    "name": "Codex-Proxy-Server",
-    "url": "https://github.com/unluckyjori/Codex-Proxy-Server",
-    "description": "A proxy server that provides a local API proxy for Codex/ChatGPT-like models.",
-    "category": "projects",
-    "repoOwner": "unluckyjori",
-    "repoName": "Codex-Proxy-Server"
+    "productId": "oh-my-opencode",
+    "type": "plugin",
+    "displayName": "Oh My Opencode",
+    "description": "Agents & Pre-built tools",
+    "repoUrl": "https://github.com/code-yeongyu/oh-my-opencode",
+    "tags": [],
+    "installation": "## Overview\n\nBackground agents, pre-built tools (LSP/AST/MCP), curated agents, and a Claude Code compatible layer."
   },
   {
-    "name": "qwen-code-oai-proxy",
-    "url": "https://github.com/aptdnfapt/qwen-code-oai-proxy",
-    "description": "An OpenAI-Compatible Proxy Server for Qwen models.",
-    "category": "projects",
-    "repoOwner": "aptdnfapt",
-    "repoName": "qwen-code-oai-proxy"
+    "productId": "opencode-openai-codex-auth",
+    "type": "plugin",
+    "displayName": "OpenAI Codex Auth",
+    "description": "ChatGPT Plus/Pro OAuth",
+    "repoUrl": "https://github.com/numman-ali/opencode-openai-codex-auth",
+    "tags": [],
+    "installation": "## Overview\n\nThis plugin enables opencode to use OpenAI's Codex backend via ChatGPT Plus/Pro OAuth authentication."
   },
   {
-    "name": "geminicli2api",
-    "url": "https://github.com/gzzhongqi/geminicli2api",
-    "description": "A proxy that converts the Gemini CLI tool into OpenAI-compatible endpoints.",
-    "category": "projects",
-    "repoOwner": "gzzhongqi",
-    "repoName": "geminicli2api"
+    "productId": "opencode-canvas",
+    "type": "plugin",
+    "displayName": "Opencode Canvas",
+    "description": "Interactive terminal canvases in tmux splits",
+    "repoUrl": "https://github.com/mailshieldai/opencode-canvas",
+    "tags": [],
+    "installation": "## Overview\n\nInteractive terminal canvases (calendars, documents, flight booking) in tmux splits. Port of claude-canvas for OpenCode."
   },
   {
-    "name": "CLIProxyAPI",
-    "url": "https://github.com/router-for-me/CLIProxyAPI",
-    "description": "A proxy server providing compatible API interfaces for multiple model CLIs.",
-    "category": "projects",
-    "repoOwner": "router-for-me",
-    "repoName": "CLIProxyAPI"
+    "productId": "opencode-ignore",
+    "type": "plugin",
+    "displayName": "Opencode Ignore",
+    "description": "Ignore files based on pattern",
+    "repoUrl": "https://github.com/lgladysz/opencode-ignore",
+    "tags": [],
+    "installation": "## Overview\n\nPlugin to ignore directory/file based on pattern."
   },
   {
-    "name": "opencode.nvim",
-    "url": "https://github.com/NickvanDyke/opencode.nvim",
-    "description": "Neovim plugin for making convenient editor-aware prompts.",
-    "category": "projects",
-    "repoOwner": "NickvanDyke",
-    "repoName": "opencode.nvim"
+    "productId": "opencode-mem",
+    "type": "plugin",
+    "displayName": "Opencode Mem",
+    "description": "Persistent memory with vector database",
+    "repoUrl": "https://github.com/tickernelz/opencode-mem",
+    "tags": [],
+    "installation": "## Overview\n\nA persistent memory system for AI coding agents that enables long-term context retention across sessions using local vector database technology. Features dual memory scopes, web interface, auto-capture system, and multi-provider AI support."
   },
   {
-    "name": "kimaki",
-    "url": "https://github.com/remorses/kimaki/",
-    "description": "A Discord bot to control opencode sessions on any computer via Discord.",
-    "category": "projects",
-    "repoOwner": "remorses",
-    "repoName": "kimaki"
+    "productId": "opencode-mystatus",
+    "type": "plugin",
+    "displayName": "opencode-mystatus",
+    "description": "Check AI subscription quotas",
+    "repoUrl": "https://github.com/vbgate/opencode-mystatus",
+    "tags": [],
+    "installation": "## Overview\n\nCheck all your AI subscription quotas in one command. Supports OpenAI (Plus/Pro/Codex, etc.), Zhipu AI, Google Antigravity, and more."
   },
   {
-    "name": "Vibe Kanban",
-    "url": "https://github.com/BloopAI/vibe-kanban",
-    "description": "A Kanban board to manage and orchestrate AI coding agents in parallel.[[1](https://www.google.com/url?sa=E&q=https%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHIHL7uayaJJgxDiGXeuGn5lO7Mu37isBe1A6HfFTG9RSQU7M4TCSC2uasqpncR57EkYh4E6Nwch-BbwcvOa1mv4cBwdzCvBqb3C4e4QWjTFaDm5680PwqIeOX4JOHllfU%3D)]",
-    "category": "projects",
-    "repoOwner": "BloopAI",
-    "repoName": "vibe-kanban"
+    "productId": "opencode-notify",
+    "type": "plugin",
+    "displayName": "Opencode Notify",
+    "description": "Native OS notifications",
+    "repoUrl": "https://github.com/kdcokenny/opencode-notify",
+    "tags": [],
+    "installation": "## Overview\n\nNative OS notifications for OpenCode - know when tasks complete."
   },
   {
-    "name": "opencode-skills",
-    "url": "https://github.com/malhashemi/opencode-skills",
-    "description": "Skills management system for organizing and tracking opencode capabilities.",
-    "category": "projects",
-    "repoOwner": "malhashemi",
-    "repoName": "opencode-skills"
+    "productId": "opencode-roadmap",
+    "type": "plugin",
+    "displayName": "Opencode Roadmap",
+    "description": "Strategic planning",
+    "repoUrl": "https://github.com/IgorWarzocha/Opencode-Roadmap",
+    "tags": [],
+    "installation": "## Overview\n\nStrategic roadmap planning and multi-agent coordination plugin. Provides project-wide planning capabilities."
   },
   {
-    "name": "opencode-sessions",
-    "url": "https://github.com/malhashemi/opencode-sessions",
-    "description": "Session management tool for opencode to track and organize coding sessions.",
-    "category": "projects",
-    "repoOwner": "malhashemi",
-    "repoName": "opencode-sessions"
+    "productId": "opencode-sessions",
+    "type": "plugin",
+    "displayName": "Opencode Sessions",
+    "description": "Session management",
+    "repoUrl": "https://github.com/malhashemi/opencode-sessions",
+    "tags": [],
+    "installation": "## Overview\n\nSession management plugin for OpenCode with multi-agent collaboration support."
   },
   {
-    "name": "Handy",
-    "url": "https://github.com/cjpais/Handy",
-    "description": "Easy Open Source Speech to Text",
-    "category": "projects",
-    "repoOwner": "cjpais",
-    "repoName": "Handy"
+    "productId": "opencode-skills",
+    "type": "plugin",
+    "displayName": "Opencode Skills",
+    "description": "Manage skills and capabilities",
+    "repoUrl": "https://github.com/malhashemi/opencode-skills",
+    "tags": [],
+    "installation": "## Overview\n\nPlugin for managing and organising opencode skills and capabilities."
   },
   {
-    "name": "opencode-web",
-    "url": "https://github.com/kcrommett/opencode-web",
-    "description": "Web interface for opencode - browser-based access to AI coding agent.",
-    "category": "projects",
-    "repoOwner": "kcrommett",
-    "repoName": "opencode-web"
+    "productId": "opencode-synced",
+    "type": "plugin",
+    "displayName": "Opencode Synced",
+    "description": "Sync configs across machines",
+    "repoUrl": "https://github.com/iHildy/opencode-synced",
+    "tags": [],
+    "installation": "## Overview\n\nEnables syncing global opencode configurations across machines with public/private visibility options."
   },
   {
-    "name": "openspec",
-    "url": "https://github.com/Fission-AI/OpenSpec",
-    "description": "Spec-driven development with opencode - structured specification management.",
-    "category": "projects",
-    "repoOwner": "Fission-AI",
-    "repoName": "OpenSpec"
+    "productId": "opencode-workspace",
+    "type": "plugin",
+    "displayName": "Opencode Workspace",
+    "description": "Multi-agent orchestration",
+    "repoUrl": "https://github.com/kdcokenny/opencode-workspace",
+    "tags": [],
+    "installation": "## Overview\n\nBundled multi-agent orchestration harness with 16 components in one install."
   },
   {
-    "name": "oc-manager",
-    "url": "https://github.com/kcrommett/oc-manager",
-    "description": "Terminal UI for inspecting, filtering, and pruning OpenCode metadata stored on disk. The app is written in TypeScript, runs on Bun, and renders with @opentui/react.",
-    "category": "projects",
-    "repoOwner": "kcrommett",
-    "repoName": "oc-manager"
+    "productId": "opencode-worktree",
+    "type": "plugin",
+    "displayName": "Opencode Worktree",
+    "description": "Zero-friction git worktrees",
+    "repoUrl": "https://github.com/kdcokenny/opencode-worktree",
+    "tags": [],
+    "installation": "## Overview\n\nZero-friction git worktrees for OpenCode. Auto-spawns terminals, syncs files, cleans up on exit."
   },
   {
-    "name": "beads",
-    "url": "https://github.com/steveyegge/beads",
-    "description": "Steve Yegge's project/task management system for agents (with beads_viewer UI)",
-    "category": "projects",
-    "repoOwner": "steveyegge",
-    "repoName": "beads"
+    "productId": "codex",
+    "type": "plugin",
+    "displayName": "OpenHax Codex",
+    "description": "OAuth authentication",
+    "repoUrl": "https://github.com/open-hax/codex",
+    "tags": [],
+    "installation": "## Overview\n\nOAuth authentication plugin for personal coding assistance with ChatGPT Plus/Pro subscriptions."
   },
   {
-    "name": "opencode-ddev",
-    "url": "https://github.com/JUVOJustin/opencode-ddev",
-    "description": "Wraps bash commands to execute inside the DDEV container (Docker-based PHP development environments.).",
-    "category": "projects",
-    "repoOwner": "JUVOJustin",
-    "repoName": "opencode-ddev"
+    "productId": "openskills",
+    "type": "plugin",
+    "displayName": "Openskills",
+    "description": "Alternative skills manager",
+    "repoUrl": "https://github.com/numman-ali/openskills",
+    "tags": [],
+    "installation": "## Overview\n\nAlternative skills management plugin for opencode with enhanced features."
   },
   {
-    "name": "GoTTY",
-    "url": "https://github.com/sorenisanerd/gotty",
-    "description": "A simple command-line tool that turns your CLI tools, like opencode, into web applications.",
-    "category": "resources",
-    "repoOwner": "sorenisanerd",
-    "repoName": "gotty"
+    "productId": "opencode-optimal-model-temps",
+    "type": "plugin",
+    "displayName": "Optimal Model Temps",
+    "description": "Optimal sampling temperatures",
+    "repoUrl": "https://github.com/Lyapsus/opencode-optimal-model-temps",
+    "tags": [],
+    "installation": "## Overview\n\nMinimal plugin that nudges specific models to their preferred sampling temperature."
+  },
+  {
+    "productId": "opencode-pilot",
+    "type": "plugin",
+    "displayName": "Pilot",
+    "description": "Automation daemon",
+    "repoUrl": "https://github.com/athal7/opencode-pilot",
+    "tags": [],
+    "installation": "## Overview\n\nAutomation daemon that polls for work from GitHub issues and Linear tickets."
+  },
+  {
+    "productId": "plannotator",
+    "type": "plugin",
+    "displayName": "Plannotator",
+    "description": "Interactive plan review UI",
+    "repoUrl": "https://github.com/backnotprop/plannotator",
+    "tags": [],
+    "installation": "## Overview\n\nPlan review UI with visual annotation, private/offline sharing, and Obsidian/Bear integration."
+  },
+  {
+    "productId": "opencode-plugin-template",
+    "type": "plugin",
+    "displayName": "Plugin Template",
+    "description": "CICD setup for plugins",
+    "repoUrl": "https://github.com/zenobi-us/opencode-plugin-template",
+    "tags": [],
+    "installation": "## Overview\n\nFocuses on providing the CICD setup with generator script, release please, bun publish, npm trusted publishing, and mise tasks."
+  },
+  {
+    "productId": "pocket-universe",
+    "type": "plugin",
+    "displayName": "Pocket Universe",
+    "description": "A subagent driven pocket universe for your primary agent",
+    "repoUrl": "https://github.com/spoons-and-mirrors/pocket-universe",
+    "tags": [],
+    "installation": "## Overview\n\nAsync agents can be powerful, but orchestration is at best finicky; they fire and forget, orphan work, lose context, waste time... and tokens. This plugin extends the native opencode subagent paradigm to provide closed loop, resilient, async agents, blocking main thread execution. A \"pocket universe\". This ships with three tools creating a robust system for parallel subagents to communicate and coordinate work"
+  },
+  {
+    "productId": "opencode-ralph-wiggum",
+    "type": "plugin",
+    "displayName": "Ralph Wiggum",
+    "description": "Self-correcting agent loops",
+    "repoUrl": "https://github.com/Th0rgal/opencode-ralph-wiggum",
+    "tags": [],
+    "installation": "## Overview\n\nIterative AI development loops with self-correcting agents based on the Ralph Wiggum technique."
+  },
+  {
+    "productId": "267f375a65378bcb9a867fd9a195db1e",
+    "type": "plugin",
+    "displayName": "Ring a Bell Example",
+    "description": "Simple terminal bell plugin",
+    "repoUrl": "https://gist.github.com/ahosker/267f375a65378bcb9a867fd9a195db1e",
+    "tags": [],
+    "installation": "## Overview\n\nA simple plugin to ring the terminal bell once a request is complete."
+  },
+  {
+    "productId": "opencode-shell-strategy",
+    "type": "plugin",
+    "displayName": "Shell Strategy",
+    "description": "Avoid interactive shell hangs",
+    "repoUrl": "https://github.com/JRedeker/opencode-shell-strategy",
+    "tags": [],
+    "installation": "## Overview\n\nInstructions file that teaches LLMs how to avoid interactive shell commands that hang in non-TTY environments."
+  },
+  {
+    "productId": "opencode-plugin-simple-memory",
+    "type": "plugin",
+    "displayName": "Simple Memory",
+    "description": "Git-based memory",
+    "repoUrl": "https://github.com/cnicolov/opencode-plugin-simple-memory",
+    "tags": [],
+    "installation": "## Overview\n\nSimple plugin to manage memory inside a git repo that can be committed and reviewed by team members."
+  },
+  {
+    "productId": "opencode-smart-title",
+    "type": "plugin",
+    "displayName": "Smart Title",
+    "description": "Auto-generate session titles",
+    "repoUrl": "https://github.com/Tarquinen/opencode-smart-title",
+    "tags": [],
+    "installation": "## Overview\n\nAuto-generates meaningful session titles using AI."
+  },
+  {
+    "productId": "opencode-smart-voice-notify",
+    "type": "plugin",
+    "displayName": "Smart Voice Notify",
+    "description": "Intelligent voice notifications",
+    "repoUrl": "https://github.com/MasuRii/opencode-smart-voice-notify",
+    "tags": [],
+    "installation": "## Overview\n\nSmart voice notification plugin with multiple TTS engines (ElevenLabs, Edge TTS, SAPI) and intelligent reminder system."
+  },
+  {
+    "productId": "subtask2",
+    "type": "plugin",
+    "displayName": "Subtask2",
+    "description": "Orchestration system",
+    "repoUrl": "https://github.com/spoons-and-mirrors/subtask2",
+    "tags": [],
+    "installation": "## Overview\n\nExtend opencode /commands into a powerful orchestration system with granular flow control."
+  },
+  {
+    "productId": "opencode-swarm-plugin",
+    "type": "plugin",
+    "displayName": "Swarm Plugin",
+    "description": "Swarm intelligence",
+    "repoUrl": "https://github.com/joelhooks/opencode-swarm-plugin",
+    "tags": [],
+    "installation": "## Overview\n\nSwarm plugin for opencode enabling swarm-based agent coordination."
+  },
+  {
+    "productId": "opencode-tokenscope",
+    "type": "plugin",
+    "displayName": "Tokenscope",
+    "description": "Token analysis & cost tracking",
+    "repoUrl": "https://github.com/ramtinJ95/opencode-tokenscope",
+    "tags": [],
+    "installation": "## Overview\n\nTokenscope, Comprehensive token usage analysis and cost tracking for opencode sessions."
+  },
+  {
+    "productId": "unmoji",
+    "type": "plugin",
+    "displayName": "UNMOJI",
+    "description": "Strip emojis from output",
+    "repoUrl": "https://codeberg.org/bastiangx/opencode-unmoji",
+    "tags": [],
+    "installation": "## Overview\n\nA simple plugin that strips ALL emojis from agent outputs in Opencode."
+  },
+  {
+    "productId": "opencode-wakatime",
+    "type": "plugin",
+    "displayName": "WakaTime",
+    "description": "WakaTime integration",
+    "repoUrl": "https://github.com/angristan/opencode-wakatime",
+    "tags": [],
+    "installation": "## Overview\n\nWakaTime integration plugin for tracking coding activity in opencode sessions."
+  },
+  {
+    "productId": "opencode-warcraft-notifications",
+    "type": "plugin",
+    "displayName": "Warcraft Notifications",
+    "description": "Fun sound notifications",
+    "repoUrl": "https://github.com/pantheon-org/opencode-warcraft-notifications",
+    "tags": [],
+    "installation": "## Overview\n\nNotification plugin with Warcraft sounds for opencode completion alerts."
+  },
+  {
+    "productId": "with-context-mcp",
+    "type": "plugin",
+    "displayName": "With Context MCP",
+    "description": "Project-specific markdown notes",
+    "repoUrl": "https://github.com/boxpositron/with-context-mcp",
+    "tags": [],
+    "installation": "## Overview\n\nMCP server for managing project-specific markdown notes with templates, batch edits, and ignore patterns."
+  },
+  {
+    "productId": "opencode-zellij-namer",
+    "type": "plugin",
+    "displayName": "Zellij Namer",
+    "description": "Auto-rename Zellij sessions",
+    "repoUrl": "https://github.com/24601/opencode-zellij-namer",
+    "tags": [],
+    "installation": "## Overview\n\nKeeps your Zellij session name in sync with your work."
+  },
+  {
+    "productId": "agent-of-empires",
+    "type": "tool",
+    "displayName": "Agent of Empires",
+    "description": "Multi-session TUI for OpenCode",
+    "repoUrl": "https://github.com/njbrake/agent-of-empires",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA terminal UI for managing multiple OpenCode sessions in tmux with git worktree integration and Docker sandboxing."
+  },
+  {
+    "productId": "beads",
+    "type": "tool",
+    "displayName": "Beads",
+    "description": "Project task management",
+    "repoUrl": "https://github.com/steveyegge/beads",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nSteve Yegge's project/task management system for agents (with beads_viewer UI)."
+  },
+  {
+    "productId": "cliproxyapi",
+    "type": "tool",
+    "displayName": "CLI Proxy API",
+    "description": "Multi-model proxy",
+    "repoUrl": "https://github.com/router-for-me/CLIProxyAPI",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA proxy server providing compatible API interfaces for multiple model CLIs."
+  },
+  {
+    "productId": "codex-proxy-server",
+    "type": "tool",
+    "displayName": "Codex Proxy Server",
+    "description": "Local API proxy",
+    "repoUrl": "https://github.com/unluckyjori/Codex-Proxy-Server",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA proxy server that provides a local API proxy for Codex/ChatGPT-like models."
+  },
+  {
+    "productId": "cupcake",
+    "type": "tool",
+    "displayName": "Cupcake",
+    "description": "Policy enforcement layer",
+    "repoUrl": "https://github.com/eqtylab/cupcake",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA native policy-layer for AI coding agents built on OPA/Rego with native OpenCode plugin support."
+  },
+  {
+    "productId": "geminicli2api",
+    "type": "tool",
+    "displayName": "Gemini CLI to API",
+    "description": "Gemini proxy",
+    "repoUrl": "https://github.com/gzzhongqi/geminicli2api",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA proxy that converts the Gemini CLI tool into OpenAI-compatible endpoints."
+  },
+  {
+    "productId": "handy",
+    "type": "tool",
+    "displayName": "Handy",
+    "description": "Speech to Text",
+    "repoUrl": "https://github.com/cjpais/Handy",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nEasy Open Source Speech to Text."
+  },
+  {
+    "productId": "kimaki",
+    "type": "tool",
+    "displayName": "Kimaki",
+    "description": "Discord bot controller",
+    "repoUrl": "https://github.com/remorses/kimaki/",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA Discord bot to control opencode sessions on any computer via Discord."
+  },
+  {
+    "productId": "mcp-voice-interface",
+    "type": "tool",
+    "displayName": "MCP Voice Interface",
+    "description": "Talk to AI assistants",
+    "repoUrl": "https://github.com/shantur/mcp-voice-interface",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nTalk to AI assistants using your voice through a web browser. Compatible with Claude Desktop and opencode."
+  },
+  {
+    "productId": "occtx",
+    "type": "tool",
+    "displayName": "OC Context (occtx)",
+    "description": "Switch contexts quickly",
+    "repoUrl": "https://github.com/hungthai1401/occtx",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA command-line tool for switching between different opencode contexts quickly."
+  },
+  {
+    "productId": "oc-manager",
+    "type": "tool",
+    "displayName": "OC Manager",
+    "description": "Metadata TUI",
+    "repoUrl": "https://github.com/kcrommett/oc-manager",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nTerminal UI for inspecting, filtering, and pruning OpenCode metadata stored on disk."
+  },
+  {
+    "productId": "ocmonitor-share",
+    "type": "tool",
+    "displayName": "OC Monitor Share",
+    "description": "CLI monitoring tool",
+    "repoUrl": "https://github.com/Shlomob/ocmonitor-share",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA CLI tool for monitoring and analysing opencode AI coding usage."
+  },
+  {
+    "productId": "octto",
+    "type": "tool",
+    "displayName": "Octto",
+    "description": "Interactive browser UI for AI brainstorming",
+    "repoUrl": "https://github.com/vtemian/octto",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nInteractive browser UI for AI brainstorming with multi-question forms, parallel exploration branches, and visual feedback."
+  },
+  {
+    "productId": "ocx",
+    "type": "tool",
+    "displayName": "OCX",
+    "description": "OpenCode package manager",
+    "repoUrl": "https://github.com/kdcokenny/ocx",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nThe missing package manager for OpenCode extensions - ShadCN model with Ghost Mode."
+  },
+  {
+    "productId": "openagent",
+    "type": "tool",
+    "displayName": "Open Agent",
+    "description": "Self-hosted control plane",
+    "repoUrl": "https://github.com/Th0rgal/openagent",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nSelf-hosted control plane for OpenCode agents with isolated Linux workspaces (systemd-nspawn), git-backed Library configuration, and multi-platform dashboards (Next.js web, SwiftUI iOS)."
+  },
+  {
+    "productId": "openchamber",
+    "type": "tool",
+    "displayName": "OpenChamber",
+    "description": "GUI for OpenCode",
+    "repoUrl": "https://github.com/btriapitsyn/openchamber",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA fan-made web and desktop interface for OpenCode with VS Code extension, multiple sessions, and git worktrees management."
+  },
+  {
+    "productId": "opencode-ddev",
+    "type": "tool",
+    "displayName": "Opencode DDEV",
+    "description": "DDEV container wrapper",
+    "repoUrl": "https://github.com/JUVOJustin/opencode-ddev",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nWraps bash commands to execute inside the DDEV container (Docker-based PHP development environments)."
+  },
+  {
+    "productId": "opencodenvim",
+    "type": "tool",
+    "displayName": "Opencode Neovim",
+    "description": "Neovim plugin",
+    "repoUrl": "https://github.com/NickvanDyke/opencode.nvim",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nNeovim plugin for making convenient editor-aware prompts."
+  },
+  {
+    "productId": "opencode-session",
+    "type": "tool",
+    "displayName": "Opencode Session Manager",
+    "description": "Session viewer & manager",
+    "repoUrl": "https://github.com/GNITOAHC/opencode-session",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nView & Manage sessions for opencode, also detect orphan sessions for deletion"
+  },
+  {
+    "productId": "opencode-web",
+    "type": "tool",
+    "displayName": "Opencode Web",
+    "description": "Browser-based access",
+    "repoUrl": "https://github.com/kcrommett/opencode-web",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nWeb interface for opencode - browser-based access to AI coding agent."
+  },
+  {
+    "productId": "openspec",
+    "type": "tool",
+    "displayName": "OpenSpec",
+    "description": "Spec-driven development",
+    "repoUrl": "https://github.com/Fission-AI/OpenSpec",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nSpec-driven development with opencode - structured specification management."
+  },
+  {
+    "productId": "openwork",
+    "type": "tool",
+    "displayName": "OpenWork",
+    "description": "Desktop GUI for OpenCode workflows",
+    "repoUrl": "https://github.com/different-ai/openwork",
+    "homepageUrl": "https://openwork.software/",
+    "tags": [
+      "desktop",
+      "gui",
+      "opencode",
+      "workflows",
+      "project"
+    ],
+    "installation": "## Overview\n\nOpen-source alternative to Claude Cowork built on top of OpenCode. Provides a polished desktop UI for sessions, skills, plugins, and templates."
+  },
+  {
+    "productId": "qwen-code-oai-proxy",
+    "type": "tool",
+    "displayName": "Qwen Code OAI Proxy",
+    "description": "Qwen model proxy",
+    "repoUrl": "https://github.com/aptdnfapt/qwen-code-oai-proxy",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nAn OpenAI-Compatible Proxy Server for Qwen models."
+  },
+  {
+    "productId": "tokscale",
+    "type": "tool",
+    "displayName": "Tokscale",
+    "description": "Token usage tracking CLI",
+    "repoUrl": "https://github.com/junhoyeo/tokscale",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA CLI tool for tracking token usage from OpenCode and other coding agents (Claude Code, Codex, Gemini CLI, and Cursor IDE)."
+  },
+  {
+    "productId": "vibe-kanban",
+    "type": "tool",
+    "displayName": "Vibe Kanban",
+    "description": "Manage AI in parallel",
+    "repoUrl": "https://github.com/BloopAI/vibe-kanban",
+    "tags": [
+      "project"
+    ],
+    "installation": "## Overview\n\nA Kanban board to manage and orchestrate AI coding agents in parallel."
+  },
+  {
+    "productId": "awesome-opencode",
+    "type": "tool",
+    "displayName": "Debug Log to Text File",
+    "description": "Troubleshooting guide",
+    "repoUrl": "https://github.com/awesome-opencode/awesome-opencode/discussions/19",
+    "tags": [
+      "resource"
+    ],
+    "installation": "## Overview\n\nHow to output a debug log from opencode to a text file for troubleshooting."
+  },
+  {
+    "productId": "gotty",
+    "type": "tool",
+    "displayName": "GoTTY",
+    "description": "Turn CLI into Web App",
+    "repoUrl": "https://github.com/sorenisanerd/gotty",
+    "tags": [
+      "resource"
+    ],
+    "installation": "## Overview\n\nA simple command-line tool that turns your CLI tools, like opencode, into web applications."
+  },
+  {
+    "productId": "opencode",
+    "type": "tool",
+    "displayName": "Opencode Config Starter",
+    "description": "Flexible config starting point",
+    "repoUrl": "https://github.com/jjmartres/opencode",
+    "tags": [
+      "resource"
+    ],
+    "installation": "## Overview\n\nA powerful custom opencode configuration with agents, commands, rules, skills, and pre-configured MCP server."
+  },
+  {
+    "productId": "opencode-ayu-theme",
+    "type": "theme",
+    "displayName": "Ayu Dark",
+    "description": "Port of the popular Ayu Dark color scheme with golden yellow accent.",
+    "repoUrl": "https://github.com/postrednik/opencode-ayu-theme",
+    "tags": [],
+    "installation": "## Overview\n\nPort of the popular Ayu Dark color scheme with golden yellow accent."
+  },
+  {
+    "productId": "opencode-ai-poimandres-theme",
+    "type": "theme",
+    "displayName": "Poimandres Theme",
+    "description": "Poimandres theme",
+    "repoUrl": "https://github.com/ajaxdude/opencode-ai-poimandres-theme",
+    "tags": [],
+    "installation": "## Overview\n\nPoimandres theme for opencode."
   }
 ]
